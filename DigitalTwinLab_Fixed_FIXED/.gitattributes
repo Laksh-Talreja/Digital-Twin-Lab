@@ -1,3 +1,4 @@
-Makefile linguist-generated=true
+Module6/CMakeLists.txt linguist-vendored
+Module6/Makefile linguist-vendored
 *.cpp linguist-language=C++
 *.h linguist-language=C++
