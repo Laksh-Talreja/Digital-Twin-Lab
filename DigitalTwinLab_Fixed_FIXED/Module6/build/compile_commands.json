@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\DigitalTwinLab_autogen\\mocs_compilation.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\build\\DigitalTwinLab_autogen\\mocs_compilation.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build/DigitalTwinLab_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/DigitalTwinLab_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\main.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\main.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/main.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\mainwindow.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\mainwindow.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/mainwindow.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/mainwindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\LoginWindow.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\LoginWindow.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/LoginWindow.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/LoginWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\UIController.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\UIController.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/UIController.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/UIController.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\DeviceDashboard.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\DeviceDashboard.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/DeviceDashboard.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/DeviceDashboard.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\DroneControlPanel.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\DroneControlPanel.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/DroneControlPanel.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/DroneControlPanel.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\SimulationControlWindow.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\SimulationControlWindow.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/SimulationControlWindow.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/SimulationControlWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\SensorMonitoringWindow.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\SensorMonitoringWindow.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/SensorMonitoringWindow.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/SensorMonitoringWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/DigitalTwinLab.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\DigitalTwinLab.dir\\TelemetryViewer.cpp.obj -c \"C:\\Users\\laksh\\Desktop\\Digital Twin Lab\\DigitalTwinLab_Fixed_FIXED\\Module6\\TelemetryViewer.cpp\"",
+  "file": "C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FIXED/Module6/TelemetryViewer.cpp",
+  "output": "CMakeFiles/DigitalTwinLab.dir/TelemetryViewer.cpp.obj"
+}
+]

@@ -1,0 +1,5 @@
+C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/CMakeFiles/DigitalTwinLab.dir
+C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/CMakeFiles/edit_cache.dir
+C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/CMakeFiles/rebuild_cache.dir
+C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/CMakeFiles/DigitalTwinLab_autogen_timestamp_deps.dir
+C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/CMakeFiles/DigitalTwinLab_autogen.dir

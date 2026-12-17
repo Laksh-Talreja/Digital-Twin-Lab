@@ -1,0 +1,16 @@
+# ninja log v7
+41	14692	7998937085306573	DigitalTwinLab_autogen/timestamp	5e4018bfb957a088
+41	14692	7998937085306573	DigitalTwinLab_autogen/mocs_compilation.cpp	5e4018bfb957a088
+41	14692	7998937085306573	C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/DigitalTwinLab_autogen/timestamp	5e4018bfb957a088
+41	14692	7998937085306573	C:/Users/laksh/Desktop/Digital Twin Lab/DigitalTwinLab_Fixed_FINAL/build/DigitalTwinLab_autogen/mocs_compilation.cpp	5e4018bfb957a088
+14721	47520	7998937089057038	CMakeFiles/DigitalTwinLab.dir/main.cpp.obj	bf7917406c2f1930
+14802	51375	7998937089873880	CMakeFiles/DigitalTwinLab.dir/UIController.cpp.obj	8c173d7db884b547
+14898	53939	7998937090827862	CMakeFiles/DigitalTwinLab.dir/SimulationControlWindow.cpp.obj	5332b680faef7378
+14795	55468	7998937089803771	CMakeFiles/DigitalTwinLab.dir/LoginWindow.cpp.obj	e73709c8848fa3e9
+14808	56862	7998937089924505	CMakeFiles/DigitalTwinLab.dir/DeviceDashboard.cpp.obj	3e12bcbefbb6751
+14815	58584	7998937090004235	CMakeFiles/DigitalTwinLab.dir/DroneControlPanel.cpp.obj	3806ab4ec4eeab4f
+14905	58736	7998937090907877	CMakeFiles/DigitalTwinLab.dir/SensorMonitoringWindow.cpp.obj	28714470586a67d4
+14713	62343	7998937088981148	CMakeFiles/DigitalTwinLab.dir/DigitalTwinLab_autogen/mocs_compilation.cpp.obj	4a96e88e30ced8b
+14912	62617	7998937090953002	CMakeFiles/DigitalTwinLab.dir/TelemetryViewer.cpp.obj	650d6c77e51b0945
+14788	62820	7998937089723788	CMakeFiles/DigitalTwinLab.dir/mainwindow.cpp.obj	ec7ceb48b99f7f75
+62820	65556	7998937570057557	DigitalTwinLab.exe	848842a69f9dad1f
